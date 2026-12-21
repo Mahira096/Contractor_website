@@ -1,14 +1,4 @@
-# 🏗️ PROFI — Professional Contractors Website
-
-\<p align="center">   \<img src="[https://www.silverwinkinstitute.com/asstes/images/Silverwink%20logo.png](https://www.silverwinkinstitute.com/asstes/images/Silverwink%20logo.png)" alt="Silverwink IT Training Institute Logo" width="180"> \</p>
-
-\<h3 align="center">A Modern Construction & Renovation Website\</h3>
-
-\<p align="center">   A responsive and visually appealing website designed to showcase professional construction, renovation, and interior improvement services. \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)">   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)">   \<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)">   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)">   \<img src="[https://img.shields.io/badge/AOS-Animation-blue?style=for-the-badge](https://img.shields.io/badge/AOS-Animation-blue?style=for-the-badge)"> \</p>
-
----
+# 🏗️ PROFI — Professional Contractors Website Template
 
 ## 📌 About The Project
 
